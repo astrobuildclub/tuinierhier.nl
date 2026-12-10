@@ -23,7 +23,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - `apple-touch-icon` (`/assets/webclip.png`).
 
 ### Gewijzigd
-- Bedrijf in `README.md`, `AGENTS.md` en `/privacy`: MIERAS.
+- Bedrijf in `README.md`, `AGENTS.md` en `/privacy`: MIERAS. Footer: "design + dev: mieras.xyz".
 - `README.md` en `AGENTS.md` volgens de huidige `_standards`: geen klantafspraken in de publieke repo, afwijkingen van de flow melden, consent en afbeeldingsprofiel vastgelegd.
 - Beelden krijgen een `srcset` (`image.layout: 'constrained'`), ook in Markdown. Tailwind-tokens verwijzen naar de SCSS-variabelen (`@theme inline`).
 - Tailwind 4 via `@tailwindcss/vite`; config als `@theme` in `src/styles/tailwind.css`; klassen gemigreerd met `@tailwindcss/upgrade`. SCSS-basis in `@layer base` zodat de cascade gelijk blijft. Verwijderd: `@astrojs/tailwind`, `@tailwindcss/typography` (ongebruikt), autoprefixer, `postcss.config.mjs`.
@@ -35,6 +35,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - `netlify.toml` (nieuw, alleen de `ignore`-regel; buildinstellingen staan in de Netlify-UI): geen build bij commits met alleen documentatie (`*.md` in de root, `.github/`). Markdown-content in `src/content/` start wel een build.
 
 ### Opgelost
+- Netlify sloeg de deploy van `staging` over na een merge, omdat de preview van de PR dezelfde inhoud had. De `ignore`-regel geldt nu alleen voor deploy previews.
 - Linkkleur in berichten: `--clr-brand` (8,9:1) in plaats van `--clr-green` (3,5:1), WCAG AA.
 - Na "Laad meer" kon je niet verder scrollen: Lenis mat de pagina via `<html>` (`height: 100%`); nu ResizeObserver op `body`.
 - E-mail overal eefje@tuinierhier.nl; LinkedIn naar het echte profiel.

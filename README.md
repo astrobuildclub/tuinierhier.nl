@@ -139,7 +139,7 @@ Bestanden in `public/assets/`, en in `src/components/sections/Hero.astro` de lij
 | `staging` | Branch deploy (goedgekeurde features, nog niet live) | https://staging--tuinierhier.netlify.app |
 | PR's | Deploy preview | link in de PR |
 
-Features gaan via een PR naar `staging`. Naar `main` alleen gebundelde releases (PR `staging → main`) en hotfixes. Commits met alleen documentatie (`*.md` in de root, `.github/`) starten geen build; Markdown-content in `src/content/` wel. Zie `~/Code/_standards/DEPLOY.md`.
+Features gaan via een PR naar `staging`. Naar `main` alleen gebundelde releases (PR `staging → main`) en hotfixes. Deploy previews met alleen documentatie (`*.md` in de root, `.github/`) worden overgeslagen; Markdown-content in `src/content/` bouwt wel. `staging` en `main` bouwen altijd. Zie `~/Code/_standards/DEPLOY.md`.
 
 Netlify: team All This, site [`tuinierhier`](https://app.netlify.com/projects/tuinierhier).
 
