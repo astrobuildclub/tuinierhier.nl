@@ -4,10 +4,9 @@
 
 | | |
 |---|---|
-| **Klant** | Tuinierhier (Eefje Peddemors) |
-| **Bedrijf** | All This |
+| **Klant** | Tuinierhier (contactpersonen: zie Notion) |
+| **Bedrijf** | MIERAS |
 | **Status** | WIP: Astro-versie staat op Netlify, tuinierhier.nl draait nog op Webflow |
-| **SLA** | Nee (later: Personal) |
 | **Live** | https://tuinierhier.nl (nog Webflow, die stuurt nu door naar `www`) |
 | **Netlify** | team All This, site `tuinierhier` |
 | **CMS** | geen: statische site, nieuws als Markdown in de repo |
@@ -19,7 +18,7 @@
 - Astro 7 · Node 22 (`.nvmrc`) · static (`output: 'static'`)
 - Styling: SCSS met Utopia (fluid type/space) en Tailwind 4 (`src/styles/tailwind.css`) · Fonts: Manrope (zelf gehost), new-spirit en anchor-web (Typekit)
 - Animatie: GSAP (ScrollTrigger) en Lenis (smooth scroll), met `prefers-reduced-motion`
-- Consent: geen tracking · Hosting: Netlify
+- Consent: volgens `_standards/CONSENT.md` (geen banner nodig) · Statistiek: geen · Hosting: Netlify
 
 ## Lokaal starten
 
@@ -52,7 +51,7 @@ public/         robots.txt, llms.txt, favicon, fonts, video en beelden
 
 ## Content en CMS
 
-- Geen CMS. De homepage-teksten staan in de componenten in `src/components/sections/`.
+- Geen CMS. Alle vaste teksten staan als Markdown in `src/content/teksten/` (zie "Teksten bewerken" hieronder).
 - Nieuws: een Markdown-bestand per bericht in `src/content/nieuws/`. De bestandsnaam is de URL (`/nieuws/<slug>`). Frontmatter:
 
   ```yaml
@@ -68,7 +67,7 @@ public/         robots.txt, llms.txt, favicon, fonts, video en beelden
   ```
 
   Afbeeldingen in de tekst: `![alt](../../assets/blog/foto.jpg)`, dan maakt Astro er WebP in de juiste maten van. Een wijziging start een Netlify-build; werk ook `public/llms.txt` bij.
-- Home toont de nieuwste 3 berichten met "Meer nieuws" (per 3); `/nieuws` toont alles.
+- Home toont de nieuwste 3 berichten met "Laad meer" (per 3) en "Bekijk archief" eronder; `/nieuws` toont alles.
 - Sanity is niet nodig (zie Notion). `~/Code/_standards/SANITY.md` geldt hier niet.
 
 ### Teksten bewerken
@@ -126,7 +125,7 @@ Bestanden in `public/assets/`, en in `src/components/sections/Hero.astro` de lij
 
 ## Privacy, toegankelijkheid en SEO
 
-- Consent: geen statistiek of embeds. Manrope is zelf gehost (`@fontsource/manrope`). Typekit (new-spirit, anchor-web) blijft extern: Adobe Fonts mag je niet zelf hosten. Dat stuurt het IP-adres van bezoekers naar Adobe; staat in de privacyverklaring (`/privacy`, concept: de [haakjes] vult de klant nog in).
+- Consent: geen statistiek of embeds. Manrope is zelf gehost (`@fontsource/manrope`). Typekit (new-spirit, anchor-web) blijft extern: Adobe Fonts mag je niet zelf hosten. Dat stuurt het IP-adres van bezoekers naar Adobe; staat in de privacyverklaring (`/privacy`, concept: de [haakjes] moeten nog ingevuld).
 - WCAG 2.2 AA: animaties respecteren `prefers-reduced-motion` (de hero-video start dan niet); hero-video heeft een pauzeknop; skip-link naar `#inhoud`.
 - SEO en AI readiness volgens `~/Code/_standards/SEO.md`: meta en Open Graph (`Seo.astro`), JSON-LD (`src/js/jsonLD.js`), sitemap (`@astrojs/sitemap`), `public/robots.txt`, `public/llms.txt` (met de hand bijhouden).
 
@@ -146,8 +145,9 @@ Netlify: team All This, site [`tuinierhier`](https://app.netlify.com/projects/tu
 
 ## Bekende issues en afspraken
 
-- Overstap van Webflow naar Netlify staat nog open. Domein altijd zonder `www`: in Netlify `tuinierhier.nl` als primair domein, `www` stuurt door.
+- Overstap van Webflow naar Netlify staat nog open. Domein altijd zonder `www`: in Netlify `tuinierhier.nl` als primair domein, `www` stuurt door. Alleen het A-record en de `www`-CNAME wijzigen: nameservers en MX blijven staan, want de mail loopt via de huidige DNS.
+- `npm audit`: 5 meldingen (moderate), één keten `css-what` → `svgo` → `astro`. Raakt alleen de build met eigen SVG's; wacht op een update van svgo/Astro. Niet `--force` gebruiken: dat zet Astro terug naar 5.15.
 
 ---
 
-Eigenaar: All This · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)
+Eigenaar: MIERAS · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)

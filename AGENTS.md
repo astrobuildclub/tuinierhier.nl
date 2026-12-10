@@ -4,12 +4,14 @@ Instructies voor AI-agents (Claude Code, Cursor, Codex) en ontwikkelaars die aan
 Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Project
-- Klant: Tuinier Hier · Bedrijf: All This · SLA: TODO
+- Klant: Tuinierhier · Bedrijf: MIERAS
+- De repo is public: geen persoonsgegevens, SLA, prijzen of klantafspraken in code of docs (zie `~/Code/_standards/GITHUB.md#public-repos`).
 - Stack: Astro 7, SCSS (Utopia) en Tailwind 4, GSAP en Lenis, Node 22 (zie `.nvmrc`, gelijk aan `NODE_VERSION` in `netlify.toml`)
 - Statische site (`output: 'static'`), **geen CMS**: Sanity is bewust niet nodig. `~/Code/_standards/SANITY.md` geldt hier niet.
 
 ## Werkwijze
 - Werk nooit direct op `main`. Branch vanaf `staging` → PR naar `staging` → deploy preview → merge. Naar `main` alleen gebundelde releases en hotfixes, volgens `~/Code/_standards/DEPLOY.md` (elke productiedeploy kost Netlify-credits).
+- Afwijken (gestapelde PR's, PR naar `main`): melden in de chat en bovenaan de PR, met de merge-volgorde.
 - Branchnamen: `feat/…`, `fix/…`, `chore/…`, `docs/…`.
 - Commit nooit `.env`-bestanden of tokens. Nieuwe variabelen: naam toevoegen aan `.env.example` en de README.
 - Variabelen met `PUBLIC_` komen in de browser terecht: nooit voor tokens.
@@ -22,7 +24,9 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 ## Conventies
 - Moderne CSS: custom properties, OKLCH-kleuren, logical properties, container queries waar zinvol.
 - Toegankelijkheid: WCAG 2.2 AA. Semantische HTML, focus-states, `prefers-reduced-motion` respecteren.
-- AVG: geen tracking of third-party embeds zonder consent.
+- AVG en consent volgens `~/Code/_standards/CONSENT.md`: geen banner, statistiek: geen, embeds pas na een klik op de embed (nu zijn er geen).
+- Afbeeldingen: profiel Website (standaard) volgens `~/Code/_standards/IMAGES.md`.
+- Animaties (GSAP): leg in een comment kort de logica uit (timeline, trigger, cleanup).
 - SEO en AI readiness (meta, JSON-LD, sitemap, robots, `llms.txt`) volgens `~/Code/_standards/SEO.md`.
 
 ## Projectspecifiek

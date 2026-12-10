@@ -1,9 +1,9 @@
 ---
-# Pagina /privacy (link in de footer). Concept: [bewaartermijn] en [provider] vult Eefje nog in.
+# Pagina /privacy (link in de footer). Concept: [bewaartermijn] en [provider] moeten nog ingevuld.
 # Pas `bijgewerkt` aan bij elke inhoudelijke wijziging.
 titel: "Privacyverklaring"
 intro: "Op tuinierhier.nl verzamel ik zo weinig mogelijk gegevens. Er zijn geen cookies, geen statistieken en geen advertenties."
-bijgewerkt: 2026-10-10
+bijgewerkt: 2026-12-10
 ---
 
 Hieronder lees je welke gegevens toch worden verwerkt, waarom, en wat je rechten zijn.
@@ -16,7 +16,7 @@ Tuinierhier, Eefje Peddemors. KvK-nummer 86677918, gevestigd in Rotterdam. Vrage
 
 De website wordt gehost door Netlify (VS). Bij elk bezoek ontvangt de server technische gegevens: je IP-adres, het type browser, de pagina die je opvraagt en het tijdstip. Die zijn nodig om de site te tonen en te beveiligen. Netlify bewaart ze kort en gebruikt ze niet om je te volgen.
 
-De site wordt beheerd door All This, die met mij een verwerkersovereenkomst heeft.
+De site wordt beheerd door MIERAS, die met mij een verwerkersovereenkomst heeft.
 
 **Grondslag:** gerechtvaardigd belang (een werkende en veilige website).
 

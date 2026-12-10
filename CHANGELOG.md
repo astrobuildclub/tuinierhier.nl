@@ -23,7 +23,8 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - `apple-touch-icon` (`/assets/webclip.png`).
 
 ### Gewijzigd
-- `README.md`: notitie "webshop later als maatwerk" weg; is geen afspraak met de klant.
+- Bedrijf in `README.md`, `AGENTS.md` en `/privacy`: MIERAS.
+- `README.md` en `AGENTS.md` volgens de huidige `_standards`: geen klantafspraken in de publieke repo, afwijkingen van de flow melden, consent en afbeeldingsprofiel vastgelegd.
 - Beelden krijgen een `srcset` (`image.layout: 'constrained'`), ook in Markdown. Tailwind-tokens verwijzen naar de SCSS-variabelen (`@theme inline`).
 - Tailwind 4 via `@tailwindcss/vite`; config als `@theme` in `src/styles/tailwind.css`; klassen gemigreerd met `@tailwindcss/upgrade`. SCSS-basis in `@layer base` zodat de cascade gelijk blijft. Verwijderd: `@astrojs/tailwind`, `@tailwindcss/typography` (ongebruikt), autoprefixer, `postcss.config.mjs`.
 - Astro 6: content collection naar de Content Layer API (`src/content.config.ts`, glob-loader), `post.id` en `render(post)`. URL's ongewijzigd.
@@ -50,6 +51,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 - Starter-inhoud: voorbeeldposts (Markdown Style Guide, Sample Blog Post, Using MDX, …), `/blog/`-pagina met Astro-header, placeholderbeelden, `navData.js`.
 
 ### Beveiliging
+- Update-ronde december 2026: Astro 7.5.0, Tailwind 4.3.5, GSAP 3.15.1, Lenis 1.3.30. `npm audit` van 8 (2 high) naar 5 moderate; rest is één keten via `svgo`, alleen bij het bouwen.
 - Astro 5 → 7 en Tailwind 3 → 4: `npm audit` van 13 naar **0** meldingen.
 - `npm audit fix` en patch-/minor-updates: van 39 naar 13 meldingen (critical 2 → 1, high 28 → 6). Astro 5.15 → 5.18, GSAP 3.15, Lenis 1.3.26, Sass, PostCSS en overige integraties.
 - Overgebleven meldingen raken bezoekers niet: ze zitten in build-tooling (Tailwind 3-keten, `sharp`, esbuild-devserver) of in Astro-features die we niet gebruiken (`define:vars`, server islands). Ze zijn pas op te lossen met majors (Astro 7, Tailwind 4): aparte PR's.
