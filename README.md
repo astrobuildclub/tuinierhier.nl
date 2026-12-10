@@ -4,10 +4,9 @@
 
 | | |
 |---|---|
-| **Klant** | Tuinierhier (Eefje Peddemors) |
-| **Bedrijf** | All This |
+| **Klant** | Tuinierhier (contactpersonen: zie Notion) |
+| **Bedrijf** | MIERAS |
 | **Status** | WIP: Astro-versie staat op Netlify, tuinierhier.nl draait nog op Webflow |
-| **SLA** | Nee (later: Personal) |
 | **Live** | https://tuinierhier.nl (nog Webflow, die stuurt nu door naar `www`) |
 | **Netlify** | team All This, site `tuinierhier` |
 | **CMS** | geen: statische site, nieuws als Markdown in de repo |
@@ -19,7 +18,7 @@
 - Astro 7 · Node 22 (`.nvmrc`) · static (`output: 'static'`)
 - Styling: SCSS met Utopia (fluid type/space) en Tailwind 4 (`src/styles/tailwind.css`) · Fonts: Manrope (zelf gehost), new-spirit en anchor-web (Typekit)
 - Animatie: GSAP (ScrollTrigger) en Lenis (smooth scroll), met `prefers-reduced-motion`
-- Consent: geen tracking · Hosting: Netlify
+- Consent: volgens `_standards/CONSENT.md` (geen banner nodig) · Statistiek: geen · Hosting: Netlify
 
 ## Lokaal starten
 
@@ -126,7 +125,7 @@ Bestanden in `public/assets/`, en in `src/components/sections/Hero.astro` de lij
 
 ## Privacy, toegankelijkheid en SEO
 
-- Consent: geen statistiek of embeds. Manrope is zelf gehost (`@fontsource/manrope`). Typekit (new-spirit, anchor-web) blijft extern: Adobe Fonts mag je niet zelf hosten. Dat stuurt het IP-adres van bezoekers naar Adobe; staat in de privacyverklaring (`/privacy`, concept: de [haakjes] vult de klant nog in).
+- Consent: geen statistiek of embeds. Manrope is zelf gehost (`@fontsource/manrope`). Typekit (new-spirit, anchor-web) blijft extern: Adobe Fonts mag je niet zelf hosten. Dat stuurt het IP-adres van bezoekers naar Adobe; staat in de privacyverklaring (`/privacy`, concept: de [haakjes] moeten nog ingevuld).
 - WCAG 2.2 AA: animaties respecteren `prefers-reduced-motion` (de hero-video start dan niet); hero-video heeft een pauzeknop; skip-link naar `#inhoud`.
 - SEO en AI readiness volgens `~/Code/_standards/SEO.md`: meta en Open Graph (`Seo.astro`), JSON-LD (`src/js/jsonLD.js`), sitemap (`@astrojs/sitemap`), `public/robots.txt`, `public/llms.txt` (met de hand bijhouden).
 
@@ -146,8 +145,9 @@ Netlify: team All This, site [`tuinierhier`](https://app.netlify.com/projects/tu
 
 ## Bekende issues en afspraken
 
-- Overstap van Webflow naar Netlify staat nog open. Domein altijd zonder `www`: in Netlify `tuinierhier.nl` als primair domein, `www` stuurt door.
+- Overstap van Webflow naar Netlify staat nog open. Domein altijd zonder `www`: in Netlify `tuinierhier.nl` als primair domein, `www` stuurt door. Alleen het A-record en de `www`-CNAME wijzigen: nameservers en MX blijven staan, want de mail loopt via de huidige DNS.
+- `npm audit`: 5 meldingen (moderate), één keten `css-what` → `svgo` → `astro`. Raakt alleen de build met eigen SVG's; wacht op een update van svgo/Astro. Niet `--force` gebruiken: dat zet Astro terug naar 5.15.
 
 ---
 
-Eigenaar: All This · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)
+Eigenaar: MIERAS · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)
