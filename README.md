@@ -125,7 +125,7 @@ Bestanden in `public/assets/`, en in `src/components/sections/Hero.astro` de lij
 
 ## Privacy, toegankelijkheid en SEO
 
-- Consent: geen statistiek of embeds. Manrope is zelf gehost (`@fontsource/manrope`). Typekit (new-spirit, anchor-web) blijft extern: Adobe Fonts mag je niet zelf hosten. Dat stuurt het IP-adres van bezoekers naar Adobe; staat in de privacyverklaring (`/privacy`, concept: de [haakjes] moeten nog ingevuld).
+- Consent: geen statistiek of embeds. Manrope is zelf gehost (`@fontsource/manrope`). Typekit (new-spirit, anchor-web) blijft extern: Adobe Fonts mag je niet zelf hosten. Dat stuurt het IP-adres van bezoekers naar Adobe; staat in de privacyverklaring (`/privacy`).
 - WCAG 2.2 AA: animaties respecteren `prefers-reduced-motion` (de hero-video start dan niet); hero-video heeft een pauzeknop; skip-link naar `#inhoud`.
 - SEO en AI readiness volgens `~/Code/_standards/SEO.md`: meta en Open Graph (`Seo.astro`), JSON-LD (`src/js/jsonLD.js`), sitemap (`@astrojs/sitemap`), `public/robots.txt`, `public/llms.txt` (met de hand bijhouden).
 

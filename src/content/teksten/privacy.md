@@ -1,5 +1,5 @@
 ---
-# Pagina /privacy (link in de footer). Concept: [bewaartermijn] en [provider] moeten nog ingevuld.
+# Pagina /privacy (link in de footer).
 # Pas `bijgewerkt` aan bij elke inhoudelijke wijziging.
 titel: "Privacyverklaring"
 intro: "Op tuinierhier.nl verzamel ik zo weinig mogelijk gegevens. Er zijn geen cookies, geen statistieken en geen advertenties."
@@ -14,21 +14,21 @@ Tuinierhier, Eefje Peddemors. KvK-nummer 86677918, gevestigd in Rotterdam. Vrage
 
 ## Als je de website bezoekt
 
-De website wordt gehost door Netlify (VS). Bij elk bezoek ontvangt de server technische gegevens: je IP-adres, het type browser, de pagina die je opvraagt en het tijdstip. Die zijn nodig om de site te tonen en te beveiligen. Netlify bewaart ze kort en gebruikt ze niet om je te volgen.
+De website wordt gehost door Netlify (VS). Bij elk bezoek ontvangt de server technische gegevens: je IP-adres, het type browser, de pagina die je opvraagt en het tijdstip. Die zijn nodig om de site te tonen en te beveiligen. Ik gebruik ze niet om je te volgen.
 
-De site wordt beheerd door MIERAS, die met mij een verwerkersovereenkomst heeft.
+De site wordt in mijn opdracht beheerd door MIERAS.
 
 **Grondslag:** gerechtvaardigd belang (een werkende en veilige website).
 
 ## Lettertypes van Adobe
 
-Voor een deel van de lettertypes gebruik ik Adobe Fonts. Je browser haalt die op bij Adobe (VS). Daarbij krijgt Adobe je IP-adres en de pagina die je bekijkt, en telt het paginaweergaven voor de licentie. Adobe zet geen cookies. Meer in de [privacyverklaring van Adobe Fonts](https://www.adobe.com/privacy/policies/adobe-fonts.html).
+Voor een deel van de lettertypes gebruik ik Adobe Fonts. Je browser haalt die op bij Adobe (VS). Daarbij ontvangt Adobe je IP-adres en ziet het op welke website de lettertypes worden gebruikt. Volgens Adobe wordt je IP-adres niet opgeslagen en worden er geen cookies geplaatst. Meer in de [privacyverklaring van Adobe Fonts](https://www.adobe.com/privacy/policies/adobe-fonts.html).
 
 **Grondslag:** gerechtvaardigd belang (de vormgeving van de site).
 
 ## Als je mij mailt
 
-Mail je mij, dan gebruik ik je naam, e-mailadres en wat je schrijft om je te antwoorden en eventueel samen te werken. Ik bewaar de mail zolang dat nodig is voor ons contact, en daarna niet langer dan [2 jaar], tenzij de wet langer vraagt (bijvoorbeeld 7 jaar voor facturen). Mijn e-mail wordt gehost door [provider].
+Mail je mij, dan gebruik ik je naam, e-mailadres en wat je schrijft om je te antwoorden en eventueel samen te werken. Ik bewaar de mail niet langer dan nodig is voor ons contact of onze samenwerking, tenzij de wet langer vraagt (bijvoorbeeld 7 jaar voor facturen). Mijn e-mail wordt gehost door Antagonist, in Nederland.
 
 **Grondslag:** jouw verzoek, of het uitvoeren van een overeenkomst.
 
