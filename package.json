@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
-    "sass": "^1.93.2",
+    "sass": "^2.1.0",
     "tailwindcss": "^4.3.3"
   }
 }
