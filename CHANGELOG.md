@@ -9,6 +9,8 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 
 ## [Unreleased]
 
+## [2026-12-22]
+
 ### Gewijzigd
 - Repo verhuisd van `astrobuildclub` naar `mieras`; links in de README bijgewerkt. Het Netlify-team blijft gelijk.
 - Footer: "website by mieras.xyz".
