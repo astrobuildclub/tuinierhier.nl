@@ -1,4 +1,6 @@
 [build]
+  # npm ci in plaats van de standaard npm install op een oude cache: zo bouwt Netlify precies de lockfile.
+  command = "npm ci && npm run build"
   # Alleen deploy previews mogen overslaan. Staging en productie bouwen altijd: CACHED_COMMIT_REF kan de
   # preview van de net gemergde PR zijn, met dezelfde inhoud, en dan zou de echte deploy wegvallen.
   # exit 0 = build overslaan: alleen .md in de root, .github/ of .vscode/ gewijzigd (zie _standards/DEPLOY.md).

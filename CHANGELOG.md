@@ -9,6 +9,17 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 
 ## [Unreleased]
 
+## [2026-12-22]
+
+### Gewijzigd
+- Repo verhuisd van `astrobuildclub` naar `mieras`; links in de README bijgewerkt. Het Netlify-team blijft gelijk.
+- Footer: "website by mieras.xyz".
+- `netlify.toml`: bouwen met `npm ci && npm run build`, zodat Netlify precies de versies uit `package-lock.json` gebruikt.
+- README en `AGENTS.md`: de site is live op Netlify, verwijzingen naar de overstap van Webflow weg.
+
+### Onderhoud
+- Astro 7.5.3, `@astrojs/sitemap` 3.7.8 en Lenis 1.3.32. TypeScript 7 en sass 2 bewust nog niet. `npm audit` blijft op 5 gemiddelde meldingen (keten `css-what` → `svgo` → `astro`).
+
 ## [2026-12-10]
 
 ### Toegevoegd
