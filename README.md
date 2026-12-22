@@ -1,17 +1,17 @@
 # tuinierhier.nl
 
-> Nieuwe website voor Tuinierhier (Eefje Peddemors), tuinfluencer: over Eefje, diensten, nieuws en contact. Vervangt de huidige Webflow-site.
+> Website voor Tuinierhier (Eefje Peddemors), tuinfluencer: over Eefje, diensten, nieuws en contact.
 
 | | |
 |---|---|
 | **Klant** | Tuinierhier (contactpersonen: zie Notion) |
 | **Bedrijf** | MIERAS |
-| **Status** | WIP: Astro-versie staat op Netlify, tuinierhier.nl draait nog op Webflow |
-| **Live** | https://tuinierhier.nl (nog Webflow, die stuurt nu door naar `www`) |
+| **Status** | Live op Netlify sinds 10-12-2026 (daarvoor Webflow) |
+| **Live** | https://tuinierhier.nl (`www` stuurt door) |
 | **Netlify** | team All This, site `tuinierhier` |
 | **CMS** | geen: statische site, nieuws als Markdown in de repo |
-| **Repo** | [github.com/astrobuildclub/tuinierhier.nl](https://github.com/astrobuildclub/tuinierhier.nl) |
-| **Notion** | [Repo-inventaris → tuinierhier.nl](https://app.notion.com/p/3f3a14629244814993eae1ce2c957353) |
+| **Repo** | [github.com/mieras/tuinierhier.nl](https://github.com/mieras/tuinierhier.nl) |
+| **Notion** | [Repo-inventaris → tuinierhier.nl](https://app.notion.com/p/3f037a3a207b81878c7dc54c8fc20229) |
 
 ## Stack
 
@@ -145,7 +145,7 @@ Netlify: team All This, site [`tuinierhier`](https://app.netlify.com/projects/tu
 
 ## Bekende issues en afspraken
 
-- Overstap van Webflow naar Netlify staat nog open. Domein altijd zonder `www`: in Netlify `tuinierhier.nl` als primair domein, `www` stuurt door. Alleen het A-record en de `www`-CNAME wijzigen: nameservers en MX blijven staan, want de mail loopt via de huidige DNS.
+- Domein altijd zonder `www`: in Netlify is `tuinierhier.nl` het primaire domein, `www` stuurt door. Nameservers en MX laten staan: de mail loopt via dezelfde DNS.
 - `npm audit`: 5 meldingen (moderate), één keten `css-what` → `svgo` → `astro`. Raakt alleen de build met eigen SVG's; wacht op een update van svgo/Astro. Niet `--force` gebruiken: dat zet Astro terug naar 5.15.
 
 ---
